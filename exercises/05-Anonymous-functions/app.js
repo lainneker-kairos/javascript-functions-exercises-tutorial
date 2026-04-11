@@ -5,3 +5,5 @@ let multi = function(a,b) {
 
 
 // Your code here
+let result = multi (324234, 47);
+console.log (result);
